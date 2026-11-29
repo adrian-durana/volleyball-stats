@@ -10,7 +10,7 @@ Install on Android:
 3. Menu (three dots) > Install app / Add to Home screen.
 4. Open it once with a connection; after that it works offline.
 
-Updating: change the version name in sw.js (vb-stats-v9 -> vb-stats-v10) whenever you edit
+Updating: change the version name in sw.js (vb-stats-v10 -> vb-stats-v11) whenever you edit
 index.html, otherwise phones keep showing the cached old version.
 
 Stats are stored on the device in the app's browser storage.
